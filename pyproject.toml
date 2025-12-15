@@ -1,0 +1,19 @@
+[project]
+name = "photo-dup"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Chris Hanlon", email = "arbalister@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pyside6>=6.10.1",
+]
+
+[project.scripts]
+photo-dup = "photo_dup:main"
+
+[build-system]
+requires = ["uv_build>=0.9.9,<0.10.0"]
+build-backend = "uv_build"
